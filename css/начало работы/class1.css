@@ -1,0 +1,27 @@
+h1 + p{
+    font-size: 200%;
+}
+p, li {
+    color: rgb(12, 66, 12);
+}
+li.special {
+    color: rgb(223, 80, 19);
+    font-weight: bold;
+}
+li em {
+    color: rgb(107, 8, 206);
+}
+p span {
+    color: red;
+}
+a:link {
+    color: pink;
+    font-size: 180%;
+  }
+  
+a:visited {
+    color: rgb(18, 159, 230);
+}
+a:hover {
+    text-decoration: none;
+}
